@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: orange;
+    height: 10vh;
+    width: 100vw;
+}
+.menu{
+    list-style: none;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 73vh;
+    width: 100vw;
+    background-color: brown ;
+}
+.esquerda{
+    display: flex;
+    background-color: aquamarine;
+    height: 35vh;
+    width: 45vw;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+}
+.esquerda p{
+    margin-top: 20px;
+}
+
+.direita{
+    display: flex;
+    background-color: black;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vw;
+    width: 100vw;
+    background-color: blue;
+    color: white;
+}
